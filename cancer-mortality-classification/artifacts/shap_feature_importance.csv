@@ -1,0 +1,122 @@
+,mean_abs_shap
+Site_Acute lymphoblastic leukaemia,0.022387278890228127
+Site_Chronic myeloid leukaemia,0.02219297079012501
+Site_Acute myeloid leukaemia,0.0214665101823143
+Site_Chronic lymphocytic leukaemia,0.02123444140819226
+Site_Bone and connective tissue,0.020343790696161254
+Site_Bladder,0.020140382723640573
+Site_Colon,0.01988109154071381
+Site_Bone and articular cartilage,0.018484624876901407
+Site_Thyroid,0.01774748219723915
+Site_Oral cavity,0.017734287642657033
+Site_Non-melanoma skin cancer,0.01770306641006226
+Site_Salivary glands,0.017701740001386
+Site_Tongue,0.01768876557778006
+Site_Oropharyngeal cancers,0.017389779176673077
+Site_Breast,0.017374932757955992
+Site_Rectum and rectosigmoid junction,0.017067996532899487
+Site_Stomach,0.01705090366417482
+Site_Oesophagus,0.016863805727537515
+Site_Pancreas,0.0167861386063374
+Site_Connective tissue,0.015170546084358782
+Site_Colorectal cancer,0.013525118761245646
+SMR_Lag1,0.012710038286360765
+"Site_Trachea, bronchus and lung",0.012544218671344308
+Sex,0.01166087023346769
+Site_Cervix uteri,0.010909847531829192
+Site_Liver and intrahepatic bile ducts,0.01075029029166493
+"Site_Lip, oral cavity and pharynx",0.010393654502931072
+Site_Multiple myeloma and malignant plasma cell neoplasms,0.009851077506009661
+Site_Non-Hodgkin lymphoma,0.009705685439681554
+Site_Mesothelioma,0.009608267343673947
+Site_Kidney,0.009442336749526823
+Site_Vagina,0.009183554398953771
+Site_Uterus,0.009155417246676277
+Site_Vulva,0.009084205546928325
+Site_Hodgkin lymphoma,0.008786910610750268
+Site_Larynx,0.008745500540374833
+Site_Ovary,0.008670609872491757
+Site_Testis,0.008637178030146358
+Site_Leukaemias,0.008381294889156028
+Site_Mouth (IARC definition),0.008233686506113417
+Site_Malignant brain cancer,0.007311634622953074
+Site_Malignant melanoma of the skin,0.007030404218788296
+"Site_Malig brain ca (incl pit. gland, cranio. duct, pineal gland)",0.006857488528801687
+Site_Head and neck,0.006021213321411905
+Site_Penis,0.004079234553140828
+MortalityRateAge30To34,0.004033380350686986
+MortalityRateAge35To39,0.003856726285061704
+MortalityRateAge20To24,0.003680646906109509
+MortalityRateAge5To9,0.003649782148472324
+Site_Prostate,0.0033067745568462733
+MortalityRateAge40To44,0.003166362380080263
+SMR_Lag2,0.0029861306350463107
+MortalityRateAge50To54,0.0027478642206796825
+MortalityRateAge90AndOver,0.0025914328938606776
+MortalityRateAge45To49,0.002545304205056989
+DeathsAllAges,0.0022656373221849584
+MortalityRateAge25To29,0.0021841687585753737
+CrudeRateUpper95pcConfidenceInterval,0.0021830165383842567
+MortalityRateAge55To59,0.002177399751455762
+MortalityRateAge10To14,0.0021327917511297346
+CrudeRate,0.0020312335114269393
+CrudeRateLower95pcConfidenceInterval,0.0019727009320172945
+MortalityRateAge65To69,0.0018867477977788645
+MortalityRateAge85To89,0.0018295778429846363
+MortalityRateAgeUnder5,0.0017408030257007837
+MortalityRateAge70To74,0.0016968059597390888
+MortalityRateAge75To79,0.0016369276233021257
+WASR,0.0015771331751682238
+MortalityRateAge60To64,0.0015455613922084161
+MortalityRateAge80To84,0.0015335234216692093
+MortalityRateAge15To19,0.0014128869394124696
+Site_All cancer types,0.00139232272380138
+Site_All cancer types incl NMSC,0.0012283134298701245
+Site_Corpus uteri,0.0007788439822870647
+Year_centered,0.0
+DeathsAge5To9_prop,0.0
+DeathsAgeUnder5_prop,0.0
+DeathsAge75To79,0.0
+DeathsAge70To74,0.0
+DeathsAge65To69,0.0
+DeathsAge60To64,0.0
+DeathsAge55To59,0.0
+DeathsAge50To54,0.0
+winsorized,0.0
+DeathsAge45To49,0.0
+is_imputed,0.0
+TotalDeaths,0.0
+DeathsAge40To44,0.0
+DeathsAge35To39,0.0
+DeathsAge30To34,0.0
+StandardisedMortalityRatio,0.0
+DeathsAge25To29,0.0
+DeathsAge20To24,0.0
+DeathsAge15To19,0.0
+DeathsAge10To14,0.0
+DeathsAge5To9,0.0
+DeathsAge80To84,0.0
+DeathsAge10To14_prop,0.0
+Deaths_Lag2,0.0
+DeathsAgeUnder5,0.0
+Deaths_Lag1,0.0
+age_entropy,0.0
+old_age_ratio,0.0
+DeathsAge90AndOver_prop,0.0
+DeathsAge85To89_prop,0.0
+DeathsAge80To84_prop,0.0
+DeathsAge75To79_prop,0.0
+DeathsAge70To74_prop,0.0
+DeathsAge65To69_prop,0.0
+DeathsAge55To59_prop,0.0
+DeathsAge15To19_prop,0.0
+DeathsAge50To54_prop,0.0
+DeathsAge45To49_prop,0.0
+DeathsAge40To44_prop,0.0
+DeathsAge35To39_prop,0.0
+DeathsAge30To34_prop,0.0
+DeathsAge25To29_prop,0.0
+DeathsAge20To24_prop,0.0
+DeathsAge90AndOver,0.0
+DeathsAge85To89,0.0
+DeathsAge60To64_prop,0.0

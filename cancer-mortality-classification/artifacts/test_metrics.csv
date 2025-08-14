@@ -1,0 +1,2 @@
+QWK,Accuracy,Accuracy_pct,Precision_macro,Precision_macro_pct,Recall_macro,Recall_macro_pct,MacroF1,F1_c0,F1_c1,F1_c2,AUC_macro,Brier,BalancedAccuracy,BalancedAccuracy_pct,MCC,Precision_c0_pct,Recall_c0_pct,Precision_c1_pct,Recall_c1_pct,Precision_c2_pct,Recall_c2_pct
+0.991304347826087,0.9882352941176471,98.82,0.9880952380952381,98.81,0.9885057471264368,98.85,0.9880914407230197,0.9824561403508771,0.9818181818181818,1.0,0.9997947454844006,0.02362788429101715,0.9885057471264368,98.85,0.9825545383241094,100.0,96.55,96.43,100.0,100.0,100.0

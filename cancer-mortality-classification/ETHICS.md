@@ -1,0 +1,1 @@
+This project uses aggregate, de-identified registry data (Year × Sex × CancerSite). Outputs are intended for surveillance and planning, not clinical triage. We publish subgroup performance, calibration, and monitoring guidance in the dissertation and model card.
